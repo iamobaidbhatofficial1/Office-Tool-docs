@@ -1,5 +1,5 @@
 ---
-aside: false
+aside: false obaid
 ---
 
 # Office Product Key {#office-product-key}
@@ -143,7 +143,9 @@ Other products cannot be activated using the default key.
 | VisioStd2021Retail | Office21R | Key | QFNR2-YGMTQ-7PYYT-667D2-V8VVX |
 | VisioStd2021Volume | Office21 | MAK, KMS | MJVNY-BYWPY-CWV6J-2RKRT-4M8QG |
 | VisioStd2024Retail | Office24R | Key | NBH3G-RGRDT-8TMGJ-CTW6Q-PYYBG |
-| VisioStd2024Volume | Office24 | MAK, KMS | JMMVY-XFNQC-KK4HK-9H7R3-WQQTV |
+| VisioStd2024Volume | Office24 | MAK, KMS | JMMVY-XFNQC-KK4HK-9H
+
+7R3-WQQTV |
 | VisioStdRetail | Office16R | Key | NJFDP-X46PK-M7DBR-VMHW6-MKMYV |
 | VisioStdVolume | Office16 | MAK, KMS | 7WHWN-4T7MP-G96JF-G33KR-W8GF4 |
 | VisioStdXVolume | Office16 | MAK, KMS | NY48V-PPYYH-3F4PX-XJRKJ-W4423 |
